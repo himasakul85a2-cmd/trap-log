@@ -3,10 +3,18 @@
 #ruleOther{margin-top:6px}#meta label:last-child{min-width:140px}select{min-height:44px}
 
 /* iOS metadata layout */
-#meta{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px 8px;align-items:start}
+#meta{display:grid;grid-template-columns:minmax(0,1fr);gap:8px;align-items:start}
 #meta label,#meta label:last-child{min-width:0;margin:0;display:block}
 #meta label:last-child{grid-column:1/-1}
 #meta input,#meta select{display:block;width:100%;min-width:0;max-width:100%;height:44px;font-size:16px;color-scheme:dark}
 #meta input[type=date]{appearance:none;-webkit-appearance:none;padding:8px 4px;text-align:center}
 #meta input[type=date]::-webkit-date-and-time-value{min-width:0;margin:0;text-align:center}
 #meta select{appearance:none;-webkit-appearance:none;padding-right:32px;background-image:url("data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 24 24%27%3E%3Cpath d=%27m6 9 6 6 6-6%27 fill=%27none%27 stroke=%27%23eef5ef%27 stroke-width=%272%27/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 8px center;background-size:18px}
+
+/* v5.3: single-column metadata on all screen sizes */
+#meta{display:grid;grid-template-columns:minmax(0,1fr);gap:8px;width:100%;min-width:0}
+#meta label{width:100%;min-width:0;max-width:100%}
+#meta input,#meta select{box-sizing:border-box;display:block;width:100%;min-width:0;max-width:100%;height:44px;min-height:44px;margin:3px 0 0;padding:8px 10px;line-height:24px}
+#meta input[type=date]{-webkit-appearance:none;appearance:none;overflow:hidden;text-align:center}
+#meta select{padding-right:32px}
+#meta #ruleOther{margin-top:6px}
