@@ -1,0 +1,1897 @@
+{
+  "version": 1,
+  "source": "射撃場リスト | Fun Clay Shooting.pdf",
+  "statusMeaning": "listed は原本に閉場表記なし（営業確認済みを意味しない）",
+  "ranges": [
+    {
+      "id": "range-3fcab937cc3447f1",
+      "name": "豊滝クレー射撃場",
+      "prefecture": "北海道",
+      "prefectureOrder": 0,
+      "status": "listed",
+      "prefectureBasis": "address",
+      "sourceIndex": 1
+    },
+    {
+      "id": "range-4718ad03acd7c5e3",
+      "name": "北海道栗山国際クレー射撃場",
+      "prefecture": "北海道",
+      "prefectureOrder": 0,
+      "status": "listed",
+      "prefectureBasis": "address",
+      "sourceIndex": 2
+    },
+    {
+      "id": "range-b799acc16b132608",
+      "name": "浦臼国際散弾銃射撃場",
+      "prefecture": "北海道",
+      "prefectureOrder": 0,
+      "status": "listed",
+      "prefectureBasis": "address",
+      "sourceIndex": 3
+    },
+    {
+      "id": "range-c8b20b2cd142e041",
+      "name": "浦臼国際ライフル射撃場",
+      "prefecture": "北海道",
+      "prefectureOrder": 0,
+      "status": "listed",
+      "prefectureBasis": "address",
+      "sourceIndex": 4
+    },
+    {
+      "id": "range-217a4892a8aabf01",
+      "name": "室内ライフル射撃場・ノースマン",
+      "prefecture": "北海道",
+      "prefectureOrder": 0,
+      "status": "listed",
+      "prefectureBasis": "address",
+      "sourceIndex": 5
+    },
+    {
+      "id": "range-77c627908e9850d1",
+      "name": "函館七飯総合射撃場",
+      "prefecture": "北海道",
+      "prefectureOrder": 0,
+      "status": "listed",
+      "prefectureBasis": "address",
+      "sourceIndex": 6
+    },
+    {
+      "id": "range-6415f0a82f215bfe",
+      "name": "ユーラップ射撃場",
+      "prefecture": "北海道",
+      "prefectureOrder": 0,
+      "status": "listed",
+      "prefectureBasis": "section",
+      "sourceIndex": 7
+    },
+    {
+      "id": "range-2d98e7e931267c6c",
+      "name": "江差支部射撃場",
+      "prefecture": "北海道",
+      "prefectureOrder": 0,
+      "status": "listed",
+      "prefectureBasis": "section",
+      "sourceIndex": 8
+    },
+    {
+      "id": "range-e2a8ab9fc0a286cb",
+      "name": "道北射撃場",
+      "prefecture": "北海道",
+      "prefectureOrder": 0,
+      "status": "listed",
+      "prefectureBasis": "address",
+      "sourceIndex": 9
+    },
+    {
+      "id": "range-1d8e1e8d1f842ffc",
+      "name": "稚内射撃場",
+      "prefecture": "北海道",
+      "prefectureOrder": 0,
+      "status": "listed",
+      "prefectureBasis": "address",
+      "sourceIndex": 10
+    },
+    {
+      "id": "range-d42ccac389eaf8ce",
+      "name": "HAP'1釧路総合射撃場",
+      "prefecture": "北海道",
+      "prefectureOrder": 0,
+      "status": "listed",
+      "prefectureBasis": "address",
+      "sourceIndex": 11
+    },
+    {
+      "id": "range-f732995d7e248804",
+      "name": "帯広国際ライフル・クレー射撃場",
+      "prefecture": "北海道",
+      "prefectureOrder": 0,
+      "status": "listed",
+      "prefectureBasis": "address",
+      "sourceIndex": 12
+    },
+    {
+      "id": "range-d9b19317f41e84d0",
+      "name": "帯広総合ライフル・クレー射撃場",
+      "prefecture": "北海道",
+      "prefectureOrder": 0,
+      "status": "listed",
+      "prefectureBasis": "address",
+      "sourceIndex": 13
+    },
+    {
+      "id": "range-7db25fb97b23b58d",
+      "name": "北見国際クレー射撃場",
+      "prefecture": "北海道",
+      "prefectureOrder": 0,
+      "status": "listed",
+      "prefectureBasis": "address",
+      "sourceIndex": 14
+    },
+    {
+      "id": "range-3b40408c4d2377a2",
+      "name": "網走射撃協会",
+      "prefecture": "北海道",
+      "prefectureOrder": 0,
+      "status": "listed",
+      "prefectureBasis": "address",
+      "sourceIndex": 15
+    },
+    {
+      "id": "range-6e4938e7f82becbc",
+      "name": "登別総合クレー射撃場",
+      "prefecture": "北海道",
+      "prefectureOrder": 0,
+      "status": "closed",
+      "prefectureBasis": "address",
+      "sourceIndex": 16
+    },
+    {
+      "id": "range-99a9b3225e0a595f",
+      "name": "美瑛白金クレー射撃場",
+      "prefecture": "北海道",
+      "prefectureOrder": 0,
+      "status": "listed",
+      "prefectureBasis": "address",
+      "sourceIndex": 17
+    },
+    {
+      "id": "range-bbf8345eb5e52892",
+      "name": "当麻ライフル射撃場",
+      "prefecture": "北海道",
+      "prefectureOrder": 0,
+      "status": "listed",
+      "prefectureBasis": "address",
+      "sourceIndex": 18
+    },
+    {
+      "id": "range-ca3bef3f63944203",
+      "name": "北見ライフル射撃場",
+      "prefecture": "北海道",
+      "prefectureOrder": 0,
+      "status": "listed",
+      "prefectureBasis": "section",
+      "sourceIndex": 19
+    },
+    {
+      "id": "range-7cff84d1278e2f81",
+      "name": "倶知安クレー射撃場",
+      "prefecture": "北海道",
+      "prefectureOrder": 0,
+      "status": "listed",
+      "prefectureBasis": "address",
+      "sourceIndex": 20
+    },
+    {
+      "id": "range-e6b9a0f7735bc8e0",
+      "name": "青森散弾銃射撃場",
+      "prefecture": "青森県",
+      "prefectureOrder": 1,
+      "status": "listed",
+      "prefectureBasis": "address",
+      "sourceIndex": 21
+    },
+    {
+      "id": "range-b1b666947f57bfdd",
+      "name": "下北郡猟友会入口クレー射撃場",
+      "prefecture": "青森県",
+      "prefectureOrder": 1,
+      "status": "listed",
+      "prefectureBasis": "address",
+      "sourceIndex": 22
+    },
+    {
+      "id": "range-eb398a2380279be9",
+      "name": "弘前クレー射撃場",
+      "prefecture": "青森県",
+      "prefectureOrder": 1,
+      "status": "listed",
+      "prefectureBasis": "address",
+      "sourceIndex": 23
+    },
+    {
+      "id": "range-2f53a4f32260bfae",
+      "name": "八戸射撃場",
+      "prefecture": "青森県",
+      "prefectureOrder": 1,
+      "status": "listed",
+      "prefectureBasis": "address",
+      "sourceIndex": 24
+    },
+    {
+      "id": "range-f36a3c8da54c268d",
+      "name": "鶯宿温泉射撃場",
+      "prefecture": "岩手県",
+      "prefectureOrder": 2,
+      "status": "listed",
+      "prefectureBasis": "address",
+      "sourceIndex": 25
+    },
+    {
+      "id": "range-78d5f49fdcd58748",
+      "name": "矢巾総合射撃場",
+      "prefecture": "岩手県",
+      "prefectureOrder": 2,
+      "status": "listed",
+      "prefectureBasis": "address",
+      "sourceIndex": 26
+    },
+    {
+      "id": "range-7e9b56395e278976",
+      "name": "花巻市クレー射撃場",
+      "prefecture": "岩手県",
+      "prefectureOrder": 2,
+      "status": "listed",
+      "prefectureBasis": "address",
+      "sourceIndex": 27
+    },
+    {
+      "id": "range-40a3772b3c774fa0",
+      "name": "大東町摺沢射撃場",
+      "prefecture": "岩手県",
+      "prefectureOrder": 2,
+      "status": "listed",
+      "prefectureBasis": "section",
+      "sourceIndex": 28
+    },
+    {
+      "id": "range-05685c37e0e1b899",
+      "name": "北上総合射撃場",
+      "prefecture": "岩手県",
+      "prefectureOrder": 2,
+      "status": "listed",
+      "prefectureBasis": "address",
+      "sourceIndex": 29
+    },
+    {
+      "id": "range-01c7e7a91386f318",
+      "name": "釜石綜合射撃場",
+      "prefecture": "岩手県",
+      "prefectureOrder": 2,
+      "status": "listed",
+      "prefectureBasis": "address",
+      "sourceIndex": 30
+    },
+    {
+      "id": "range-4f17324bc2cd7979",
+      "name": "宮古指定射撃場",
+      "prefecture": "岩手県",
+      "prefectureOrder": 2,
+      "status": "listed",
+      "prefectureBasis": "address",
+      "sourceIndex": 31
+    },
+    {
+      "id": "range-8331a9e05d6bd227",
+      "name": "岩手一戸綜合射撃場",
+      "prefecture": "岩手県",
+      "prefectureOrder": 2,
+      "status": "listed",
+      "prefectureBasis": "address",
+      "sourceIndex": 32
+    },
+    {
+      "id": "range-104e1213f20e2492",
+      "name": "久慈常設射撃場",
+      "prefecture": "岩手県",
+      "prefectureOrder": 2,
+      "status": "listed",
+      "prefectureBasis": "address",
+      "sourceIndex": 33
+    },
+    {
+      "id": "range-ffad932b5cc848ef",
+      "name": "岩泉常設射撃場",
+      "prefecture": "岩手県",
+      "prefectureOrder": 2,
+      "status": "listed",
+      "prefectureBasis": "address",
+      "sourceIndex": 34
+    },
+    {
+      "id": "range-a776b4541f491312",
+      "name": "仙台綜合射撃場",
+      "prefecture": "宮城県",
+      "prefectureOrder": 3,
+      "status": "listed",
+      "prefectureBasis": "address",
+      "sourceIndex": 35
+    },
+    {
+      "id": "range-7b94f6326f6f9e39",
+      "name": "気仙沼ライフル射撃場",
+      "prefecture": "宮城県",
+      "prefectureOrder": 3,
+      "status": "listed",
+      "prefectureBasis": "address",
+      "sourceIndex": 36
+    },
+    {
+      "id": "range-8fd543c826081861",
+      "name": "宮城県クレー射撃場",
+      "prefecture": "宮城県",
+      "prefectureOrder": 3,
+      "status": "listed",
+      "prefectureBasis": "address",
+      "sourceIndex": 37
+    },
+    {
+      "id": "range-b14cd93e69b89a3d",
+      "name": "鳴子町クレー射撃場",
+      "prefecture": "宮城県",
+      "prefectureOrder": 3,
+      "status": "listed",
+      "prefectureBasis": "address",
+      "sourceIndex": 38
+    },
+    {
+      "id": "range-efd3ba6ebbb6a168",
+      "name": "志たかぢや綜合射撃場",
+      "prefecture": "宮城県",
+      "prefectureOrder": 3,
+      "status": "listed",
+      "prefectureBasis": "address",
+      "sourceIndex": 39
+    },
+    {
+      "id": "range-587a11abb54c20d0",
+      "name": "宮城県ライフル射撃場",
+      "prefecture": "宮城県",
+      "prefectureOrder": 3,
+      "status": "listed",
+      "prefectureBasis": "address",
+      "sourceIndex": 40
+    },
+    {
+      "id": "range-06cc72372cf4c901",
+      "name": "大館大子内射撃場",
+      "prefecture": "秋田県",
+      "prefectureOrder": 4,
+      "status": "listed",
+      "prefectureBasis": "address",
+      "sourceIndex": 41
+    },
+    {
+      "id": "range-89c9757f5ea678e2",
+      "name": "北部シーサイド射撃場",
+      "prefecture": "秋田県",
+      "prefectureOrder": 4,
+      "status": "listed",
+      "prefectureBasis": "address",
+      "sourceIndex": 42
+    },
+    {
+      "id": "range-3ad56d839bd0dc2e",
+      "name": "男鹿市脇本クレー射撃場",
+      "prefecture": "秋田県",
+      "prefectureOrder": 4,
+      "status": "listed",
+      "prefectureBasis": "address",
+      "sourceIndex": 43
+    },
+    {
+      "id": "range-d3d2af9d75d7ef20",
+      "name": "本荘射撃場",
+      "prefecture": "秋田県",
+      "prefectureOrder": 4,
+      "status": "listed",
+      "prefectureBasis": "address",
+      "sourceIndex": 44
+    },
+    {
+      "id": "range-aa86373b0f1fb2d0",
+      "name": "秋田県立総合射撃場",
+      "prefecture": "秋田県",
+      "prefectureOrder": 4,
+      "status": "listed",
+      "prefectureBasis": "address",
+      "sourceIndex": 45
+    },
+    {
+      "id": "range-6e8cba39187aef2c",
+      "name": "大曲綜合射撃場",
+      "prefecture": "秋田県",
+      "prefectureOrder": 4,
+      "status": "closed",
+      "prefectureBasis": "section",
+      "sourceIndex": 46
+    },
+    {
+      "id": "range-02b28fa2f46c2dc3",
+      "name": "鳥海射撃場",
+      "prefecture": "秋田県",
+      "prefectureOrder": 4,
+      "status": "listed",
+      "prefectureBasis": "address",
+      "sourceIndex": 47
+    },
+    {
+      "id": "range-b0714c1a0e1b5195",
+      "name": "湯沢市クレー射撃場",
+      "prefecture": "秋田県",
+      "prefectureOrder": 4,
+      "status": "listed",
+      "prefectureBasis": "address",
+      "sourceIndex": 48
+    },
+    {
+      "id": "range-498b5a082a3343b9",
+      "name": "田沢湖クレー射撃場",
+      "prefecture": "秋田県",
+      "prefectureOrder": 4,
+      "status": "listed",
+      "prefectureBasis": "address",
+      "sourceIndex": 49
+    },
+    {
+      "id": "range-0b7ba90105d0ef50",
+      "name": "東根クレー射撃場",
+      "prefecture": "山形県",
+      "prefectureOrder": 5,
+      "status": "listed",
+      "prefectureBasis": "address",
+      "sourceIndex": 50
+    },
+    {
+      "id": "range-61cd7d83d3bcc922",
+      "name": "山形県猟友会射撃センター",
+      "prefecture": "山形県",
+      "prefectureOrder": 5,
+      "status": "listed",
+      "prefectureBasis": "address",
+      "sourceIndex": 51
+    },
+    {
+      "id": "range-cf138a6fe8724112",
+      "name": "遊佐町射撃場",
+      "prefecture": "山形県",
+      "prefectureOrder": 5,
+      "status": "listed",
+      "prefectureBasis": "section",
+      "sourceIndex": 52
+    },
+    {
+      "id": "range-05538831d9e76742",
+      "name": "羽黒射撃場",
+      "prefecture": "山形県",
+      "prefectureOrder": 5,
+      "status": "listed",
+      "prefectureBasis": "address",
+      "sourceIndex": 53
+    },
+    {
+      "id": "range-b50728b714bb0214",
+      "name": "南陽市赤湯クレー射撃場",
+      "prefecture": "山形県",
+      "prefectureOrder": 5,
+      "status": "listed",
+      "prefectureBasis": "address",
+      "sourceIndex": 54
+    },
+    {
+      "id": "range-7ccc7831255fa8d1",
+      "name": "米沢猟友会クレー射撃場",
+      "prefecture": "山形県",
+      "prefectureOrder": 5,
+      "status": "listed",
+      "prefectureBasis": "section",
+      "sourceIndex": 55
+    },
+    {
+      "id": "range-678d723159aafda3",
+      "name": "小国町猟友会射撃場",
+      "prefecture": "山形県",
+      "prefectureOrder": 5,
+      "status": "listed",
+      "prefectureBasis": "section",
+      "sourceIndex": 56
+    },
+    {
+      "id": "range-6ecc1ff870627d10",
+      "name": "南陽市ライフル射撃場",
+      "prefecture": "山形県",
+      "prefectureOrder": 5,
+      "status": "listed",
+      "prefectureBasis": "address",
+      "sourceIndex": 57
+    },
+    {
+      "id": "range-7f70f90ef22985b9",
+      "name": "白川射撃場",
+      "prefecture": "山形県",
+      "prefectureOrder": 5,
+      "status": "listed",
+      "prefectureBasis": "address",
+      "sourceIndex": 58
+    },
+    {
+      "id": "range-937ca476b40ace28",
+      "name": "鳥海クレー射撃場",
+      "prefecture": "山形県",
+      "prefectureOrder": 5,
+      "status": "listed",
+      "prefectureBasis": "address",
+      "sourceIndex": 59
+    },
+    {
+      "id": "range-f833c3a27d492e31",
+      "name": "福島市クレー射撃場",
+      "prefecture": "福島県",
+      "prefectureOrder": 6,
+      "status": "listed",
+      "prefectureBasis": "address",
+      "sourceIndex": 60
+    },
+    {
+      "id": "range-02f6bc508c071338",
+      "name": "梁川射撃場",
+      "prefecture": "福島県",
+      "prefectureOrder": 6,
+      "status": "listed",
+      "prefectureBasis": "section",
+      "sourceIndex": 61
+    },
+    {
+      "id": "range-3d279681d3f14c3a",
+      "name": "二本松総合射撃場",
+      "prefecture": "福島県",
+      "prefectureOrder": 6,
+      "status": "listed",
+      "prefectureBasis": "address",
+      "sourceIndex": 62
+    },
+    {
+      "id": "range-5087989cb4ca6cc4",
+      "name": "福島中央国際射撃場（旧宇津峰射撃場）",
+      "prefecture": "福島県",
+      "prefectureOrder": 6,
+      "status": "listed",
+      "prefectureBasis": "address",
+      "sourceIndex": 63
+    },
+    {
+      "id": "range-d10fb9c568518e72",
+      "name": "石川常設射撃場",
+      "prefecture": "福島県",
+      "prefectureOrder": 6,
+      "status": "listed",
+      "prefectureBasis": "address",
+      "sourceIndex": 64
+    },
+    {
+      "id": "range-ed5174eb39668852",
+      "name": "矢祭射撃場",
+      "prefecture": "福島県",
+      "prefectureOrder": 6,
+      "status": "listed",
+      "prefectureBasis": "address",
+      "sourceIndex": 65
+    },
+    {
+      "id": "range-2254dce23b74b20c",
+      "name": "磐梯国際クレー射撃場",
+      "prefecture": "福島県",
+      "prefectureOrder": 6,
+      "status": "listed",
+      "prefectureBasis": "address",
+      "sourceIndex": 66
+    },
+    {
+      "id": "range-7cd97cd9b4d1606d",
+      "name": "喜多方猟友会研修センター",
+      "prefecture": "福島県",
+      "prefectureOrder": 6,
+      "status": "listed",
+      "prefectureBasis": "address",
+      "sourceIndex": 67
+    },
+    {
+      "id": "range-858dbe6441f7b552",
+      "name": "田島町川島射撃場",
+      "prefecture": "福島県",
+      "prefectureOrder": 6,
+      "status": "listed",
+      "prefectureBasis": "section",
+      "sourceIndex": 68
+    },
+    {
+      "id": "range-5f03424108d1174f",
+      "name": "いわき総合射撃場",
+      "prefecture": "福島県",
+      "prefectureOrder": 6,
+      "status": "listed",
+      "prefectureBasis": "address",
+      "sourceIndex": 69
+    },
+    {
+      "id": "range-1a57258ea80e25f5",
+      "name": "相馬市初野射撃場",
+      "prefecture": "福島県",
+      "prefectureOrder": 6,
+      "status": "listed",
+      "prefectureBasis": "address",
+      "sourceIndex": 70
+    },
+    {
+      "id": "range-2831e57c599e1542",
+      "name": "小野常設射撃場",
+      "prefecture": "福島県",
+      "prefectureOrder": 6,
+      "status": "listed",
+      "prefectureBasis": "address",
+      "sourceIndex": 71
+    },
+    {
+      "id": "range-fb303bb93a5a5bfe",
+      "name": "会津総合射撃場",
+      "prefecture": "福島県",
+      "prefectureOrder": 6,
+      "status": "listed",
+      "prefectureBasis": "address",
+      "sourceIndex": 72
+    },
+    {
+      "id": "range-b99c288e2df2b73f",
+      "name": "茨城県狩猟研修センター射撃場",
+      "prefecture": "茨城県",
+      "prefectureOrder": 7,
+      "status": "listed",
+      "prefectureBasis": "address",
+      "sourceIndex": 73
+    },
+    {
+      "id": "range-650a65ac5edb2040",
+      "name": "高萩射撃場",
+      "prefecture": "茨城県",
+      "prefectureOrder": 7,
+      "status": "closed",
+      "prefectureBasis": "address",
+      "sourceIndex": 74
+    },
+    {
+      "id": "range-6d83fac03572bcd6",
+      "name": "潮来射撃場",
+      "prefecture": "茨城県",
+      "prefectureOrder": 7,
+      "status": "closed",
+      "prefectureBasis": "section",
+      "sourceIndex": 75
+    },
+    {
+      "id": "range-ebac0d68f2f296a5",
+      "name": "筑波射撃場",
+      "prefecture": "茨城県",
+      "prefectureOrder": 7,
+      "status": "listed",
+      "prefectureBasis": "address",
+      "sourceIndex": 76
+    },
+    {
+      "id": "range-f9d7b26c6a5a82c1",
+      "name": "友部射撃場",
+      "prefecture": "茨城県",
+      "prefectureOrder": 7,
+      "status": "listed",
+      "prefectureBasis": "address",
+      "sourceIndex": 77
+    },
+    {
+      "id": "range-efc6af65ecde2f5a",
+      "name": "栃木県ライフル射撃場",
+      "prefecture": "栃木県",
+      "prefectureOrder": 8,
+      "status": "listed",
+      "prefectureBasis": "address",
+      "sourceIndex": 78
+    },
+    {
+      "id": "range-e307c2c1d5004228",
+      "name": "足利アップル射撃場",
+      "prefecture": "栃木県",
+      "prefectureOrder": 8,
+      "status": "listed",
+      "prefectureBasis": "address",
+      "sourceIndex": 79
+    },
+    {
+      "id": "range-d66fecd491fd117b",
+      "name": "ニッコー栃木綜合射撃場",
+      "prefecture": "栃木県",
+      "prefectureOrder": 8,
+      "status": "listed",
+      "prefectureBasis": "address",
+      "sourceIndex": 80
+    },
+    {
+      "id": "range-4368d1b550780a2a",
+      "name": "古峰ヶ原射撃場",
+      "prefecture": "栃木県",
+      "prefectureOrder": 8,
+      "status": "listed",
+      "prefectureBasis": "address",
+      "sourceIndex": 81
+    },
+    {
+      "id": "range-f30a710900ad62fa",
+      "name": "塩那総合射撃場",
+      "prefecture": "栃木県",
+      "prefectureOrder": 8,
+      "status": "listed",
+      "prefectureBasis": "address",
+      "sourceIndex": 82
+    },
+    {
+      "id": "range-d310f9933215e890",
+      "name": "那須国際射撃場",
+      "prefecture": "栃木県",
+      "prefectureOrder": 8,
+      "status": "listed",
+      "prefectureBasis": "address",
+      "sourceIndex": 83
+    },
+    {
+      "id": "range-320b36ee45bc1231",
+      "name": "塩谷射撃場",
+      "prefecture": "栃木県",
+      "prefectureOrder": 8,
+      "status": "listed",
+      "prefectureBasis": "address",
+      "sourceIndex": 84
+    },
+    {
+      "id": "range-f7959f24d1e2c938",
+      "name": "鬼石国際射撃場",
+      "prefecture": "群馬県",
+      "prefectureOrder": 9,
+      "status": "listed",
+      "prefectureBasis": "address",
+      "sourceIndex": 85
+    },
+    {
+      "id": "range-a6766373f50ca0f3",
+      "name": "ぐんまジャイアント総合射撃場",
+      "prefecture": "群馬県",
+      "prefectureOrder": 9,
+      "status": "listed",
+      "prefectureBasis": "address",
+      "sourceIndex": 86
+    },
+    {
+      "id": "range-84bf7dfaa8c9dc5a",
+      "name": "群馬県安中総合射撃場",
+      "prefecture": "群馬県",
+      "prefectureOrder": 9,
+      "status": "listed",
+      "prefectureBasis": "address",
+      "sourceIndex": 87
+    },
+    {
+      "id": "range-41de16246c16c952",
+      "name": "百穴射撃場",
+      "prefecture": "埼玉県",
+      "prefectureOrder": 10,
+      "status": "listed",
+      "prefectureBasis": "address",
+      "sourceIndex": 88
+    },
+    {
+      "id": "range-d4a6547bd7321e1c",
+      "name": "埼玉県長瀞総合射撃場",
+      "prefecture": "埼玉県",
+      "prefectureOrder": 10,
+      "status": "listed",
+      "prefectureBasis": "address",
+      "sourceIndex": 89
+    },
+    {
+      "id": "range-5d395ba51df46fe1",
+      "name": "成田射撃場",
+      "prefecture": "千葉県",
+      "prefectureOrder": 11,
+      "status": "listed",
+      "prefectureBasis": "address",
+      "sourceIndex": 90
+    },
+    {
+      "id": "range-a8776d0ccf019c59",
+      "name": "銚子射撃場",
+      "prefecture": "千葉県",
+      "prefectureOrder": 11,
+      "status": "listed",
+      "prefectureBasis": "address",
+      "sourceIndex": 91
+    },
+    {
+      "id": "range-86f665ba13492c35",
+      "name": "京葉射撃倶楽部",
+      "prefecture": "千葉県",
+      "prefectureOrder": 11,
+      "status": "listed",
+      "prefectureBasis": "address",
+      "sourceIndex": 92
+    },
+    {
+      "id": "range-de62541be3ddcae3",
+      "name": "千葉県射撃場",
+      "prefecture": "千葉県",
+      "prefectureOrder": 11,
+      "status": "listed",
+      "prefectureBasis": "address",
+      "sourceIndex": 93
+    },
+    {
+      "id": "range-e537556ada107b3e",
+      "name": "金谷国際射撃場",
+      "prefecture": "千葉県",
+      "prefectureOrder": 11,
+      "status": "closed",
+      "prefectureBasis": "address",
+      "sourceIndex": 94
+    },
+    {
+      "id": "range-3834469c3f891996",
+      "name": "鴨川国際射撃場",
+      "prefecture": "千葉県",
+      "prefectureOrder": 11,
+      "status": "closed",
+      "prefectureBasis": "address",
+      "sourceIndex": 95
+    },
+    {
+      "id": "range-cff651869b8fba32",
+      "name": "千葉県総合スポーツセンター射撃場",
+      "prefecture": "千葉県",
+      "prefectureOrder": 11,
+      "status": "listed",
+      "prefectureBasis": "address",
+      "sourceIndex": 96
+    },
+    {
+      "id": "range-8bd4e8b3855ec093",
+      "name": "神奈川大井射撃場",
+      "prefecture": "神奈川県",
+      "prefectureOrder": 13,
+      "status": "listed",
+      "prefectureBasis": "address",
+      "sourceIndex": 97
+    },
+    {
+      "id": "range-74a4566220f64c82",
+      "name": "神奈川県立伊勢原射撃場",
+      "prefecture": "神奈川県",
+      "prefectureOrder": 13,
+      "status": "listed",
+      "prefectureBasis": "address",
+      "sourceIndex": 98
+    },
+    {
+      "id": "range-90128893cab54c95",
+      "name": "新津クレー射撃場",
+      "prefecture": "新潟県",
+      "prefectureOrder": 14,
+      "status": "listed",
+      "prefectureBasis": "address",
+      "sourceIndex": 99
+    },
+    {
+      "id": "range-ca44a930e694d8b5",
+      "name": "巻射撃場",
+      "prefecture": "新潟県",
+      "prefectureOrder": 14,
+      "status": "listed",
+      "prefectureBasis": "address",
+      "sourceIndex": 100
+    },
+    {
+      "id": "range-53550478e1d50992",
+      "name": "長岡国際射撃場",
+      "prefecture": "新潟県",
+      "prefectureOrder": 14,
+      "status": "listed",
+      "prefectureBasis": "address",
+      "sourceIndex": 101
+    },
+    {
+      "id": "range-225dcf80aa825406",
+      "name": "柏崎射撃場",
+      "prefecture": "新潟県",
+      "prefectureOrder": 14,
+      "status": "closed",
+      "prefectureBasis": "address",
+      "sourceIndex": 102
+    },
+    {
+      "id": "range-72dcac736c0e0044",
+      "name": "まつだい射撃場",
+      "prefecture": "新潟県",
+      "prefectureOrder": 14,
+      "status": "listed",
+      "prefectureBasis": "section",
+      "sourceIndex": 103
+    },
+    {
+      "id": "range-7209fa2d165b4eb3",
+      "name": "新潟県猟友会ライフル射撃場",
+      "prefecture": "新潟県",
+      "prefectureOrder": 14,
+      "status": "listed",
+      "prefectureBasis": "address",
+      "sourceIndex": 104
+    },
+    {
+      "id": "range-92603666cafa3e0d",
+      "name": "富山県福光射撃場",
+      "prefecture": "富山県",
+      "prefectureOrder": 15,
+      "status": "listed",
+      "prefectureBasis": "address",
+      "sourceIndex": 105
+    },
+    {
+      "id": "range-48e83a71d0481e30",
+      "name": "南砺市クレー射撃場",
+      "prefecture": "富山県",
+      "prefectureOrder": 15,
+      "status": "listed",
+      "prefectureBasis": "address",
+      "sourceIndex": 106
+    },
+    {
+      "id": "range-5346acf8562e7701",
+      "name": "南砺市大口径ライフル射撃場",
+      "prefecture": "富山県",
+      "prefectureOrder": 15,
+      "status": "listed",
+      "prefectureBasis": "address",
+      "sourceIndex": 107
+    },
+    {
+      "id": "range-e6a90de34c262f6c",
+      "name": "医王山ライフル射撃場",
+      "prefecture": "石川県",
+      "prefectureOrder": 16,
+      "status": "listed",
+      "prefectureBasis": "address",
+      "sourceIndex": 108
+    },
+    {
+      "id": "range-845afd0b644e4725",
+      "name": "加賀散弾銃射撃場",
+      "prefecture": "石川県",
+      "prefectureOrder": 16,
+      "status": "listed",
+      "prefectureBasis": "address",
+      "sourceIndex": 109
+    },
+    {
+      "id": "range-9a0581c9a0a2ddf9",
+      "name": "福井県立クレー射撃場",
+      "prefecture": "福井県",
+      "prefectureOrder": 17,
+      "status": "listed",
+      "prefectureBasis": "address",
+      "sourceIndex": 110
+    },
+    {
+      "id": "range-6994c9eee11677f4",
+      "name": "山梨県立八代射撃場",
+      "prefecture": "山梨県",
+      "prefectureOrder": 18,
+      "status": "listed",
+      "prefectureBasis": "address",
+      "sourceIndex": 111
+    },
+    {
+      "id": "range-e2d64e0c722cb903",
+      "name": "下部射撃場",
+      "prefecture": "山梨県",
+      "prefectureOrder": 18,
+      "status": "listed",
+      "prefectureBasis": "address",
+      "sourceIndex": 112
+    },
+    {
+      "id": "range-cb65543638e135ff",
+      "name": "都留市鹿留射撃場",
+      "prefecture": "山梨県",
+      "prefectureOrder": 18,
+      "status": "listed",
+      "prefectureBasis": "address",
+      "sourceIndex": 113
+    },
+    {
+      "id": "range-c80f0b1bffbb9661",
+      "name": "富士五湖ライフル・クレー射撃場",
+      "prefecture": "山梨県",
+      "prefectureOrder": 18,
+      "status": "listed",
+      "prefectureBasis": "address",
+      "sourceIndex": 114
+    },
+    {
+      "id": "range-3ca358f30b7104a1",
+      "name": "大月国際クレー射撃場",
+      "prefecture": "山梨県",
+      "prefectureOrder": 18,
+      "status": "listed",
+      "prefectureBasis": "address",
+      "sourceIndex": 115
+    },
+    {
+      "id": "range-2c0c654c9a61e9d8",
+      "name": "長野射撃場",
+      "prefecture": "長野県",
+      "prefectureOrder": 19,
+      "status": "listed",
+      "prefectureBasis": "address",
+      "sourceIndex": 116
+    },
+    {
+      "id": "range-7968eadcb5def7ea",
+      "name": "中野総合教習射撃場",
+      "prefecture": "長野県",
+      "prefectureOrder": 19,
+      "status": "closed",
+      "prefectureBasis": "section",
+      "sourceIndex": 117
+    },
+    {
+      "id": "range-c78b24ef5f0059fa",
+      "name": "菅平射撃場",
+      "prefecture": "長野県",
+      "prefectureOrder": 19,
+      "status": "listed",
+      "prefectureBasis": "address",
+      "sourceIndex": 118
+    },
+    {
+      "id": "range-bc6f178e3a8da758",
+      "name": "佐久平国際射撃場",
+      "prefecture": "長野県",
+      "prefectureOrder": 19,
+      "status": "listed",
+      "prefectureBasis": "address",
+      "sourceIndex": 119
+    },
+    {
+      "id": "range-fda9b3d94a0df833",
+      "name": "長野県営総合射撃場",
+      "prefecture": "長野県",
+      "prefectureOrder": 19,
+      "status": "listed",
+      "prefectureBasis": "address",
+      "sourceIndex": 120
+    },
+    {
+      "id": "range-021733ed3b57b217",
+      "name": "飯田国際射撃場",
+      "prefecture": "長野県",
+      "prefectureOrder": 19,
+      "status": "listed",
+      "prefectureBasis": "section",
+      "sourceIndex": 121
+    },
+    {
+      "id": "range-5f6fe178dcccd262",
+      "name": "木曽国際射撃場",
+      "prefecture": "長野県",
+      "prefectureOrder": 19,
+      "status": "listed",
+      "prefectureBasis": "address",
+      "sourceIndex": 122
+    },
+    {
+      "id": "range-b0a26230f8bfecef",
+      "name": "寿スキート射撃場",
+      "prefecture": "長野県",
+      "prefectureOrder": 19,
+      "status": "listed",
+      "prefectureBasis": "address",
+      "sourceIndex": 123
+    },
+    {
+      "id": "range-a6df40cf07b1154c",
+      "name": "中信国際射撃場",
+      "prefecture": "長野県",
+      "prefectureOrder": 19,
+      "status": "listed",
+      "prefectureBasis": "address",
+      "sourceIndex": 124
+    },
+    {
+      "id": "range-8aa5d1560eb65963",
+      "name": "大町総合射撃場",
+      "prefecture": "長野県",
+      "prefectureOrder": 19,
+      "status": "listed",
+      "prefectureBasis": "address",
+      "sourceIndex": 125
+    },
+    {
+      "id": "range-bf51dcef3c89a9e1",
+      "name": "揖斐教習射撃場",
+      "prefecture": "岐阜県",
+      "prefectureOrder": 20,
+      "status": "listed",
+      "prefectureBasis": "address",
+      "sourceIndex": 126
+    },
+    {
+      "id": "range-9296fbbe9529558b",
+      "name": "関国際射撃場",
+      "prefecture": "岐阜県",
+      "prefectureOrder": 20,
+      "status": "listed",
+      "prefectureBasis": "address",
+      "sourceIndex": 127
+    },
+    {
+      "id": "range-91e7544bb834531c",
+      "name": "土岐市総合射撃場",
+      "prefecture": "岐阜県",
+      "prefectureOrder": 20,
+      "status": "listed",
+      "prefectureBasis": "address",
+      "sourceIndex": 128
+    },
+    {
+      "id": "range-4e5afccd2954ca2f",
+      "name": "飛騨猟友会片野教習射撃場",
+      "prefecture": "岐阜県",
+      "prefectureOrder": 20,
+      "status": "uncertain",
+      "prefectureBasis": "section",
+      "sourceIndex": 129
+    },
+    {
+      "id": "range-05ad10d3667190f7",
+      "name": "郡上総合射撃場",
+      "prefecture": "岐阜県",
+      "prefectureOrder": 20,
+      "status": "listed",
+      "prefectureBasis": "address",
+      "sourceIndex": 130
+    },
+    {
+      "id": "range-759b9e8b11c455a1",
+      "name": "恵那市射撃場",
+      "prefecture": "岐阜県",
+      "prefectureOrder": 20,
+      "status": "listed",
+      "prefectureBasis": "address",
+      "sourceIndex": 131
+    },
+    {
+      "id": "range-4e26583a7e8353f8",
+      "name": "白川射撃場",
+      "prefecture": "岐阜県",
+      "prefectureOrder": 20,
+      "status": "listed",
+      "prefectureBasis": "address",
+      "sourceIndex": 132
+    },
+    {
+      "id": "range-520a34b1ed8ea5ac",
+      "name": "美女高原射撃場（飛騨猟友会教習射撃場）",
+      "prefecture": "岐阜県",
+      "prefectureOrder": 20,
+      "status": "listed",
+      "prefectureBasis": "address",
+      "sourceIndex": 133
+    },
+    {
+      "id": "range-36da574cd92d7d63",
+      "name": "須山クレー射撃場",
+      "prefecture": "静岡県",
+      "prefectureOrder": 21,
+      "status": "listed",
+      "prefectureBasis": "address",
+      "sourceIndex": 134
+    },
+    {
+      "id": "range-e9182d637b6333ed",
+      "name": "富士国際岩本山射撃場",
+      "prefecture": "静岡県",
+      "prefectureOrder": 21,
+      "status": "listed",
+      "prefectureBasis": "address",
+      "sourceIndex": 135
+    },
+    {
+      "id": "range-99d9b11b03eeb77e",
+      "name": "静岡クレー射撃場",
+      "prefecture": "静岡県",
+      "prefectureOrder": 21,
+      "status": "listed",
+      "prefectureBasis": "address",
+      "sourceIndex": 136
+    },
+    {
+      "id": "range-dae4d1109ad8e085",
+      "name": "袋井クレー射撃場",
+      "prefecture": "静岡県",
+      "prefectureOrder": 21,
+      "status": "listed",
+      "prefectureBasis": "address",
+      "sourceIndex": 137
+    },
+    {
+      "id": "range-c13b14b22322a938",
+      "name": "西富士ライフル射撃場",
+      "prefecture": "静岡県",
+      "prefectureOrder": 21,
+      "status": "listed",
+      "prefectureBasis": "address",
+      "sourceIndex": 138
+    },
+    {
+      "id": "range-50b3912a19ddb3e8",
+      "name": "観音山射撃場",
+      "prefecture": "静岡県",
+      "prefectureOrder": 21,
+      "status": "listed",
+      "prefectureBasis": "address",
+      "sourceIndex": 139
+    },
+    {
+      "id": "range-924c4769e0c04ee5",
+      "name": "水窪射撃技術訓練ｾﾝﾀｰ",
+      "prefecture": "静岡県",
+      "prefectureOrder": 21,
+      "status": "listed",
+      "prefectureBasis": "address",
+      "sourceIndex": 140
+    },
+    {
+      "id": "range-8863621c3ae22e0e",
+      "name": "藤川射撃場",
+      "prefecture": "愛知県",
+      "prefectureOrder": 22,
+      "status": "listed",
+      "prefectureBasis": "address",
+      "sourceIndex": 141
+    },
+    {
+      "id": "range-c1209dff5fbefbdd",
+      "name": "愛知県総合射撃場",
+      "prefecture": "愛知県",
+      "prefectureOrder": 22,
+      "status": "listed",
+      "prefectureBasis": "address",
+      "sourceIndex": 142
+    },
+    {
+      "id": "range-e2a2b09e1cec0259",
+      "name": "三重県上野射撃場",
+      "prefecture": "三重県",
+      "prefectureOrder": 23,
+      "status": "listed",
+      "prefectureBasis": "address",
+      "sourceIndex": 143
+    },
+    {
+      "id": "range-dc6b4edd33da0159",
+      "name": "京都笠取国際射撃場",
+      "prefecture": "京都府",
+      "prefectureOrder": 25,
+      "status": "listed",
+      "prefectureBasis": "address",
+      "sourceIndex": 144
+    },
+    {
+      "id": "range-b5bdb03925d9e456",
+      "name": "京都府射撃場",
+      "prefecture": "京都府",
+      "prefectureOrder": 25,
+      "status": "listed",
+      "prefectureBasis": "section",
+      "sourceIndex": 145
+    },
+    {
+      "id": "range-cd71a1823ac06e38",
+      "name": "京北綜合射撃場",
+      "prefecture": "京都府",
+      "prefectureOrder": 25,
+      "status": "listed",
+      "prefectureBasis": "address",
+      "sourceIndex": 146
+    },
+    {
+      "id": "range-b4c41fdbba290370",
+      "name": "岩屋射撃場",
+      "prefecture": "京都府",
+      "prefectureOrder": 25,
+      "status": "listed",
+      "prefectureBasis": "address",
+      "sourceIndex": 147
+    },
+    {
+      "id": "range-d7294355a2745dad",
+      "name": "高槻国際射撃場",
+      "prefecture": "大阪府",
+      "prefectureOrder": 26,
+      "status": "listed",
+      "prefectureBasis": "address",
+      "sourceIndex": 148
+    },
+    {
+      "id": "range-e18fca410a17757d",
+      "name": "岸和田国際射撃場",
+      "prefecture": "大阪府",
+      "prefectureOrder": 26,
+      "status": "listed",
+      "prefectureBasis": "address",
+      "sourceIndex": 149
+    },
+    {
+      "id": "range-1731e96c5002f1aa",
+      "name": "大阪総合射撃場",
+      "prefecture": "大阪府",
+      "prefectureOrder": 26,
+      "status": "listed",
+      "prefectureBasis": "address",
+      "sourceIndex": 150
+    },
+    {
+      "id": "range-cc7e990ae29e1618",
+      "name": "須磨綜合射撃場",
+      "prefecture": "兵庫県",
+      "prefectureOrder": 27,
+      "status": "listed",
+      "prefectureBasis": "address",
+      "sourceIndex": 151
+    },
+    {
+      "id": "range-4b68f159e321763c",
+      "name": "上郡クレー射撃場",
+      "prefecture": "兵庫県",
+      "prefectureOrder": 27,
+      "status": "listed",
+      "prefectureBasis": "address",
+      "sourceIndex": 152
+    },
+    {
+      "id": "range-6aea9a79e8a41513",
+      "name": "兵庫県立総合射撃場",
+      "prefecture": "兵庫県",
+      "prefectureOrder": 27,
+      "status": "listed",
+      "prefectureBasis": "address",
+      "sourceIndex": 153
+    },
+    {
+      "id": "range-cd24eda4cedaf425",
+      "name": "田辺射撃場",
+      "prefecture": "和歌山県",
+      "prefectureOrder": 29,
+      "status": "listed",
+      "prefectureBasis": "address",
+      "sourceIndex": 154
+    },
+    {
+      "id": "range-9d02ee67d0291801",
+      "name": "米子国際射撃場",
+      "prefecture": "鳥取県",
+      "prefectureOrder": 30,
+      "status": "listed",
+      "prefectureBasis": "address",
+      "sourceIndex": 155
+    },
+    {
+      "id": "range-5c21a24b0047ad46",
+      "name": "倉吉市営射撃場",
+      "prefecture": "鳥取県",
+      "prefectureOrder": 30,
+      "status": "listed",
+      "prefectureBasis": "address",
+      "sourceIndex": 156
+    },
+    {
+      "id": "range-fa91327e769eea7c",
+      "name": "鳥取クレー射撃場",
+      "prefecture": "鳥取県",
+      "prefectureOrder": 30,
+      "status": "listed",
+      "prefectureBasis": "address",
+      "sourceIndex": 157
+    },
+    {
+      "id": "range-38952ebdbb5817a2",
+      "name": "島根大東クレー射撃場",
+      "prefecture": "島根県",
+      "prefectureOrder": 31,
+      "status": "listed",
+      "prefectureBasis": "address",
+      "sourceIndex": 158
+    },
+    {
+      "id": "range-7be0a6f2101aa3e8",
+      "name": "大田市猟友会クレー射撃場",
+      "prefecture": "島根県",
+      "prefectureOrder": 31,
+      "status": "listed",
+      "prefectureBasis": "address",
+      "sourceIndex": 159
+    },
+    {
+      "id": "range-d9dc286a3288267e",
+      "name": "浜田射撃場",
+      "prefecture": "島根県",
+      "prefectureOrder": 31,
+      "status": "listed",
+      "prefectureBasis": "address",
+      "sourceIndex": 160
+    },
+    {
+      "id": "range-1789bf09e83f9bab",
+      "name": "隠岐猟友会飯の山射撃場",
+      "prefecture": "島根県",
+      "prefectureOrder": 31,
+      "status": "listed",
+      "prefectureBasis": "address",
+      "sourceIndex": 161
+    },
+    {
+      "id": "range-40e14773c20d4453",
+      "name": "岡山県クレー射撃場",
+      "prefecture": "岡山県",
+      "prefectureOrder": 32,
+      "status": "listed",
+      "prefectureBasis": "address",
+      "sourceIndex": 162
+    },
+    {
+      "id": "range-6713d021d35fa2e1",
+      "name": "倉敷国際射撃場",
+      "prefecture": "岡山県",
+      "prefectureOrder": 32,
+      "status": "listed",
+      "prefectureBasis": "address",
+      "sourceIndex": 163
+    },
+    {
+      "id": "range-4deb73d6ab9e8c1d",
+      "name": "湯原国際射撃場",
+      "prefecture": "岡山県",
+      "prefectureOrder": 32,
+      "status": "listed",
+      "prefectureBasis": "address",
+      "sourceIndex": 164
+    },
+    {
+      "id": "range-54649167a6d64994",
+      "name": "加茂青柳射撃場",
+      "prefecture": "岡山県",
+      "prefectureOrder": 32,
+      "status": "listed",
+      "prefectureBasis": "address",
+      "sourceIndex": 165
+    },
+    {
+      "id": "range-5cef682b84d4fb6c",
+      "name": "御津ライフル射撃場",
+      "prefecture": "岡山県",
+      "prefectureOrder": 32,
+      "status": "listed",
+      "prefectureBasis": "address",
+      "sourceIndex": 166
+    },
+    {
+      "id": "range-2392c6f47de14a32",
+      "name": "広島国際射撃場",
+      "prefecture": "広島県",
+      "prefectureOrder": 33,
+      "status": "listed",
+      "prefectureBasis": "address",
+      "sourceIndex": 167
+    },
+    {
+      "id": "range-c70bfac859d248d5",
+      "name": "甲山国際射撃場",
+      "prefecture": "広島県",
+      "prefectureOrder": 33,
+      "status": "listed",
+      "prefectureBasis": "address",
+      "sourceIndex": 168
+    },
+    {
+      "id": "range-75ea933b226987fd",
+      "name": "東城国際射撃場",
+      "prefecture": "広島県",
+      "prefectureOrder": 33,
+      "status": "listed",
+      "prefectureBasis": "address",
+      "sourceIndex": 169
+    },
+    {
+      "id": "range-62241622642b25e7",
+      "name": "熊毛総合射撃場",
+      "prefecture": "山口県",
+      "prefectureOrder": 34,
+      "status": "listed",
+      "prefectureBasis": "address",
+      "sourceIndex": 170
+    },
+    {
+      "id": "range-ca37c84f12430246",
+      "name": "鹿野射撃場",
+      "prefecture": "山口県",
+      "prefectureOrder": 34,
+      "status": "listed",
+      "prefectureBasis": "address",
+      "sourceIndex": 171
+    },
+    {
+      "id": "range-0c0fe2169252bd2e",
+      "name": "萩クレー射撃場",
+      "prefecture": "山口県",
+      "prefectureOrder": 34,
+      "status": "listed",
+      "prefectureBasis": "address",
+      "sourceIndex": 172
+    },
+    {
+      "id": "range-69cb46841cad446b",
+      "name": "下関国際総合射撃場",
+      "prefecture": "山口県",
+      "prefectureOrder": 34,
+      "status": "listed",
+      "prefectureBasis": "address",
+      "sourceIndex": 173
+    },
+    {
+      "id": "range-a3d0cddca39d95ba",
+      "name": "大神子射撃場",
+      "prefecture": "徳島県",
+      "prefectureOrder": 35,
+      "status": "listed",
+      "prefectureBasis": "address",
+      "sourceIndex": 174
+    },
+    {
+      "id": "range-705377b278fd53f7",
+      "name": "一宮射撃場",
+      "prefecture": "徳島県",
+      "prefectureOrder": 35,
+      "status": "listed",
+      "prefectureBasis": "address",
+      "sourceIndex": 175
+    },
+    {
+      "id": "range-7ff94fb6968f3a3c",
+      "name": "鷲敷射撃場",
+      "prefecture": "徳島県",
+      "prefectureOrder": 35,
+      "status": "listed",
+      "prefectureBasis": "section",
+      "sourceIndex": 176
+    },
+    {
+      "id": "range-deb73c6c87e855a0",
+      "name": "徳島市ライフル射撃場",
+      "prefecture": "徳島県",
+      "prefectureOrder": 35,
+      "status": "listed",
+      "prefectureBasis": "address",
+      "sourceIndex": 177
+    },
+    {
+      "id": "range-581556cc036de1dd",
+      "name": "高松国際射撃場",
+      "prefecture": "香川県",
+      "prefectureOrder": 36,
+      "status": "listed",
+      "prefectureBasis": "address",
+      "sourceIndex": 178
+    },
+    {
+      "id": "range-090e7654bd173c35",
+      "name": "四国中央射撃場",
+      "prefecture": "愛媛県",
+      "prefectureOrder": 37,
+      "status": "listed",
+      "prefectureBasis": "address",
+      "sourceIndex": 179
+    },
+    {
+      "id": "range-bf435f031056006b",
+      "name": "東予クレー射撃場",
+      "prefecture": "愛媛県",
+      "prefectureOrder": 37,
+      "status": "listed",
+      "prefectureBasis": "address",
+      "sourceIndex": 180
+    },
+    {
+      "id": "range-c1db69995e170445",
+      "name": "犬寄国際クレー射撃場",
+      "prefecture": "愛媛県",
+      "prefectureOrder": 37,
+      "status": "listed",
+      "prefectureBasis": "address",
+      "sourceIndex": 181
+    },
+    {
+      "id": "range-a1a4059a9f96d36c",
+      "name": "松山総合クレー射撃場",
+      "prefecture": "愛媛県",
+      "prefectureOrder": 37,
+      "status": "listed",
+      "prefectureBasis": "address",
+      "sourceIndex": 182
+    },
+    {
+      "id": "range-8aef20f78e02a93e",
+      "name": "鬼北クレー射撃場",
+      "prefecture": "愛媛県",
+      "prefectureOrder": 37,
+      "status": "listed",
+      "prefectureBasis": "address",
+      "sourceIndex": 183
+    },
+    {
+      "id": "range-6db4e4f4ccbb05a0",
+      "name": "ミロク高知射撃場",
+      "prefecture": "高知県",
+      "prefectureOrder": 38,
+      "status": "listed",
+      "prefectureBasis": "address",
+      "sourceIndex": 184
+    },
+    {
+      "id": "range-202b26aebdbb6902",
+      "name": "高知クレー射撃場",
+      "prefecture": "高知県",
+      "prefectureOrder": 38,
+      "status": "listed",
+      "prefectureBasis": "address",
+      "sourceIndex": 185
+    },
+    {
+      "id": "range-3f2b83cfbb33f2c3",
+      "name": "佐川射撃場",
+      "prefecture": "高知県",
+      "prefectureOrder": 38,
+      "status": "listed",
+      "prefectureBasis": "address",
+      "sourceIndex": 186
+    },
+    {
+      "id": "range-51180f7e853ecb58",
+      "name": "北幡射撃場",
+      "prefecture": "高知県",
+      "prefectureOrder": 38,
+      "status": "listed",
+      "prefectureBasis": "section",
+      "sourceIndex": 187
+    },
+    {
+      "id": "range-086268e0ed30999c",
+      "name": "竹村クレー射撃場",
+      "prefecture": "高知県",
+      "prefectureOrder": 38,
+      "status": "listed",
+      "prefectureBasis": "address",
+      "sourceIndex": 188
+    },
+    {
+      "id": "range-b64b1c8245d927b1",
+      "name": "ジャイアントクラブ射撃場",
+      "prefecture": "高知県",
+      "prefectureOrder": 38,
+      "status": "listed",
+      "prefectureBasis": "address",
+      "sourceIndex": 189
+    },
+    {
+      "id": "range-53e4ffb50384b331",
+      "name": "福岡県立総合射撃場",
+      "prefecture": "福岡県",
+      "prefectureOrder": 39,
+      "status": "listed",
+      "prefectureBasis": "address",
+      "sourceIndex": 190
+    },
+    {
+      "id": "range-4c7844b14f062ae8",
+      "name": "佐賀県射撃研修センター",
+      "prefecture": "佐賀県",
+      "prefectureOrder": 40,
+      "status": "listed",
+      "prefectureBasis": "address",
+      "sourceIndex": 191
+    },
+    {
+      "id": "range-11e58cd8bc52879b",
+      "name": "鳥栖クレー射撃場",
+      "prefecture": "佐賀県",
+      "prefectureOrder": 40,
+      "status": "listed",
+      "prefectureBasis": "address",
+      "sourceIndex": 192
+    },
+    {
+      "id": "range-d17a5217599cbba7",
+      "name": "長崎クレー射撃場",
+      "prefecture": "長崎県",
+      "prefectureOrder": 41,
+      "status": "listed",
+      "prefectureBasis": "address",
+      "sourceIndex": 193
+    },
+    {
+      "id": "range-b3962f996dcace29",
+      "name": "玉名クレー射撃場",
+      "prefecture": "熊本県",
+      "prefectureOrder": 42,
+      "status": "listed",
+      "prefectureBasis": "address",
+      "sourceIndex": 194
+    },
+    {
+      "id": "range-dc54b41c0da50ab3",
+      "name": "熊本クレー射撃場",
+      "prefecture": "熊本県",
+      "prefectureOrder": 42,
+      "status": "listed",
+      "prefectureBasis": "address",
+      "sourceIndex": 195
+    },
+    {
+      "id": "range-e222f91b361c9b6d",
+      "name": "八代日奈久射撃場",
+      "prefecture": "熊本県",
+      "prefectureOrder": 42,
+      "status": "listed",
+      "prefectureBasis": "address",
+      "sourceIndex": 196
+    },
+    {
+      "id": "range-1072d1add7160ec6",
+      "name": "熊本県総合射撃場",
+      "prefecture": "熊本県",
+      "prefectureOrder": 42,
+      "status": "listed",
+      "prefectureBasis": "address",
+      "sourceIndex": 197
+    },
+    {
+      "id": "range-ae6b9b2a1931d93d",
+      "name": "芦北町立湯浦温泉射撃場",
+      "prefecture": "熊本県",
+      "prefectureOrder": 42,
+      "status": "listed",
+      "prefectureBasis": "section",
+      "sourceIndex": 198
+    },
+    {
+      "id": "range-66d2620ac0f88845",
+      "name": "人吉射撃場",
+      "prefecture": "熊本県",
+      "prefectureOrder": 42,
+      "status": "listed",
+      "prefectureBasis": "address",
+      "sourceIndex": 199
+    },
+    {
+      "id": "range-b80e85a7d54dfb72",
+      "name": "上球磨射撃場",
+      "prefecture": "熊本県",
+      "prefectureOrder": 42,
+      "status": "listed",
+      "prefectureBasis": "section",
+      "sourceIndex": 200
+    },
+    {
+      "id": "range-461ede839cbfb4a6",
+      "name": "別府市営湯山クレー射撃場",
+      "prefecture": "大分県",
+      "prefectureOrder": 43,
+      "status": "listed",
+      "prefectureBasis": "address",
+      "sourceIndex": 201
+    },
+    {
+      "id": "range-d44dbbf1b5cbbf83",
+      "name": "玖珠郡クレー射撃場",
+      "prefecture": "大分県",
+      "prefectureOrder": 43,
+      "status": "listed",
+      "prefectureBasis": "address",
+      "sourceIndex": 202
+    },
+    {
+      "id": "range-d21e835ea23a1e80",
+      "name": "大分射撃場",
+      "prefecture": "大分県",
+      "prefectureOrder": 43,
+      "status": "listed",
+      "prefectureBasis": "address",
+      "sourceIndex": 203
+    },
+    {
+      "id": "range-c589301f634cea4c",
+      "name": "宮崎遠山クレー射撃場",
+      "prefecture": "宮崎県",
+      "prefectureOrder": 44,
+      "status": "listed",
+      "prefectureBasis": "address",
+      "sourceIndex": 204
+    },
+    {
+      "id": "range-bd60a7207b50a2e0",
+      "name": "上村クレー射撃場",
+      "prefecture": "宮崎県",
+      "prefectureOrder": 44,
+      "status": "listed",
+      "prefectureBasis": "section",
+      "sourceIndex": 205
+    },
+    {
+      "id": "range-87e09600dd521cdd",
+      "name": "日向石川クレー射撃場",
+      "prefecture": "宮崎県",
+      "prefectureOrder": 44,
+      "status": "listed",
+      "prefectureBasis": "section",
+      "sourceIndex": 206
+    },
+    {
+      "id": "range-84881c2f16f07184",
+      "name": "延岡射撃場",
+      "prefecture": "宮崎県",
+      "prefectureOrder": 44,
+      "status": "listed",
+      "prefectureBasis": "section",
+      "sourceIndex": 207
+    },
+    {
+      "id": "range-9bd5e890626a04fa",
+      "name": "鹿児島射撃場",
+      "prefecture": "鹿児島県",
+      "prefectureOrder": 45,
+      "status": "listed",
+      "prefectureBasis": "address",
+      "sourceIndex": 208
+    },
+    {
+      "id": "range-f35fff09c0eea297",
+      "name": "加治木クレー射撃場",
+      "prefecture": "鹿児島県",
+      "prefectureOrder": 45,
+      "status": "listed",
+      "prefectureBasis": "address",
+      "sourceIndex": 209
+    },
+    {
+      "id": "range-e607d3368d56081c",
+      "name": "南日本総合クレー射撃場",
+      "prefecture": "鹿児島県",
+      "prefectureOrder": 45,
+      "status": "listed",
+      "prefectureBasis": "section",
+      "sourceIndex": 210
+    }
+  ]
+}
