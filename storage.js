@@ -1,4 +1,4 @@
-/* TRAP LOG v5.6.1 — IndexedDB storage and ordered save queue. */
+/* TRAP LOG v6.0 — IndexedDB storage and ordered save queue. */
 export function openStorage() {
   return new Promise((resolve,reject)=>{
     const request=indexedDB.open('TrapLogDB',1);
@@ -43,4 +43,13 @@ export function createSaveQueue(write,onStatus=()=>{}){
     return job;
   }
   return {save,retry:()=>latest===null?Promise.resolve():save(latest),flush:()=>tail};
+}
+
+// Commit local state and synchronization checkpoint in the same transaction.
+export function writeStorageBatch(db,entries){
+ return new Promise((resolve,reject)=>{
+  const tx=db.transaction('records','readwrite'),store=tx.objectStore('records');
+  for(const [key,value] of entries)store.put(value,key);
+  tx.oncomplete=()=>resolve();tx.onabort=tx.onerror=()=>reject(tx.error||new Error('Write failed'));
+ });
 }
